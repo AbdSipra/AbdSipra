@@ -4,9 +4,9 @@
 
 ### AI Engineer | Computer Vision | Agentic AI | MLOps
 
-[LinkedIn](https://www.linkedin.com/in/abdullahsipra) ·
-[GitHub](https://github.com/AbdSipra) ·
-[Email](mailto:abdullahsipra2003@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0E75B6?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullahsipra)
+[![GitHub](https://img.shields.io/badge/GitHub-0E75B6?style=flat-square&logo=github&logoColor=white)](https://github.com/AbdSipra)
+[![Email](https://img.shields.io/badge/Email-0E75B6?style=flat-square&logo=gmail&logoColor=white)](mailto:abdullahsipra2003@gmail.com)
 
 Karachi, Pakistan
 
@@ -32,41 +32,64 @@ I have worked on multi-agent systems, computer vision pipelines, machine learnin
 
 ## Areas of Focus
 
-- Machine Learning and Deep Learning
-- Computer Vision
-- Agentic AI and LLM Systems
-- MLOps and AI Infrastructure
-- AI APIs, Automation, and Integrations
+- **Machine Learning & Deep Learning**
+- **Computer Vision**
+- **Agentic AI & LLM Systems**
+- **MLOps & AI Infrastructure**
+- **AI APIs, Automation & Integrations**
 
 ---
 
 ## Technical Stack
 
-**AI / ML**
+### AI & Machine Learning
 
-`Machine Learning` `Deep Learning` `Computer Vision` `NLP` `Agentic AI` `RAG`
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-0E75B6?style=flat-square)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-0E75B6?style=flat-square)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-0E75B6?style=flat-square&logo=opencv&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-0E75B6?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-0E75B6?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-0E75B6?style=flat-square)
 
-**Languages**
+### Languages
 
-`Python` `C++` `SQL` `JavaScript` `HTML/CSS`
+![Python](https://img.shields.io/badge/Python-0E75B6?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-0E75B6?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-0E75B6?style=flat-square&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-0E75B6?style=flat-square&logo=javascript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-0E75B6?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-0E75B6?style=flat-square&logo=css&logoColor=white)
 
-**Frameworks & Libraries**
+### Frameworks & Libraries
 
-`PyTorch` `TensorFlow` `Scikit-learn` `LangChain` `FastAPI` `React` `Node.js`
+![PyTorch](https://img.shields.io/badge/PyTorch-0E75B6?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0E75B6?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0E75B6?style=flat-square&logo=scikitlearn&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-0E75B6?style=flat-square&logo=langchain&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0E75B6?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-0E75B6?style=flat-square&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-0E75B6?style=flat-square&logo=nodedotjs&logoColor=white)
 
-**Data & Computer Vision**
+### Data & Computer Vision
 
-`Pandas` `NumPy` `OpenCV`
+![Pandas](https://img.shields.io/badge/Pandas-0E75B6?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-0E75B6?style=flat-square&logo=numpy&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-0E75B6?style=flat-square&logo=opencv&logoColor=white)
 
-**MLOps & Engineering**
+### MLOps & Engineering
 
-`Git` `Docker` `GitHub Actions` `Jenkins` `Kubernetes` `Kubeflow` `MLflow` `DVC`
+![Git](https://img.shields.io/badge/Git-0E75B6?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0E75B6?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0E75B6?style=flat-square&logo=githubactions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-0E75B6?style=flat-square&logo=jenkins&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0E75B6?style=flat-square&logo=kubernetes&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0E75B6?style=flat-square&logo=mlflow&logoColor=white)
 
 ---
 
 # Selected Projects
 
-A collection of projects across Agentic AI, Computer Vision, MLOps, NLP, and Machine Learning.
+A selection of projects across **Agentic AI, Computer Vision, MLOps, NLP, and Machine Learning**.
 
 Collaborative projects hosted on teammates' repositories are clearly identified.
 
@@ -238,9 +261,9 @@ Personal portfolio website built using React and Vite.
 
 ## Freelance & Collaboration
 
-I work on practical AI engineering projects involving Python automation, AI model integration, APIs, databases, and backend services.
+I work on practical AI engineering projects involving **Python automation, AI model integration, APIs, databases, and backend services**.
 
-[AI Automation Services on Fiverr](https://www.fiverr.com/s/aexaxmK)
+[View AI Automation Services](https://www.fiverr.com/s/aexaxmK)
 
 For professional discussions, technical collaborations, or project inquiries, connect with me through LinkedIn or email.
 
@@ -270,8 +293,8 @@ For professional discussions, technical collaborations, or project inquiries, co
 
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/abdullahsipra) ·
-[GitHub](https://github.com/AbdSipra) ·
-[Email](mailto:abdullahsipra2003@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0E75B6?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullahsipra)
+[![GitHub](https://img.shields.io/badge/GitHub-0E75B6?style=flat-square&logo=github&logoColor=white)](https://github.com/AbdSipra)
+[![Email](https://img.shields.io/badge/Email-0E75B6?style=flat-square&logo=gmail&logoColor=white)](mailto:abdullahsipra2003@gmail.com)
 
 </div>
