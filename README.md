@@ -1,18 +1,15 @@
+
 <div align="center">
 
 # Abdullah Ahmed Nawaz Sipra
 
-### AI Engineer | Computer Vision | Agentic AI | MLOps
+### AI/ML Engineer | Computer Vision | Agentic AI | MLOps
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0E75B6?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullahsipra)
-[![GitHub](https://img.shields.io/badge/GitHub-0E75B6?style=flat-square&logo=github&logoColor=white)](https://github.com/AbdSipra)
-[![Email](https://img.shields.io/badge/Email-0E75B6?style=flat-square&logo=gmail&logoColor=white)](mailto:abdullahsipra2003@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullahsipra)
+[![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbdSipra/Portfolio)
+[![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullahsipra2003@gmail.com)
 
 Karachi, Pakistan
-
-</div>
-
-<div align="center">
 
 *"And that there is not for man except that [good] for which he strives." — Quran 53:39*
 
@@ -20,281 +17,327 @@ Karachi, Pakistan
 
 ---
 
-## About
+## About Me
 
-BS Artificial Intelligence graduate from **FAST-NUCES, Islamabad**, with hands-on experience in **Computer Vision, Machine Learning, Agentic AI, and MLOps**.
+Artificial Intelligence graduate from **FAST-NUCES, Islamabad**, with practical experience in Computer Vision, Machine Learning, Agentic AI, and MLOps.
 
-My work focuses on building practical AI systems across the development lifecycle — including data preparation, model development, evaluation, APIs, automation workflows, and deployment.
+My work focuses on developing AI systems, from data preparation and model development to backend integration, evaluation, automation, and deployment.
 
-I have worked on multi-agent systems, computer vision pipelines, machine learning applications, AI-powered tools, and production-oriented MLOps workflows.
+### Areas of Focus
+
+- Computer Vision and Deep Learning
+- Agentic AI and Multi-Agent Systems
+- Large Language Models and RAG
+- Applied Machine Learning
+- MLOps and AI Infrastructure
+- AI Application Development and Automation
 
 ---
 
-## Areas of Focus
+## Professional Experience
 
-- **Machine Learning & Deep Learning**
-- **Computer Vision**
-- **Agentic AI & LLM Systems**
-- **MLOps & AI Infrastructure**
-- **AI APIs, Automation & Integrations**
+### AI/ML Engineer Intern — Chrio
+
+**May 2025 – August 2025 | Research & Development**
+
+- Contributed to a computer vision-based cricket batting simulation system using real domestic and international match footage.
+- Annotated over 3,000 images and engineered visual features for machine learning-based prediction.
+- Supported research, model development, data preparation, and evaluation.
+
+---
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Multi-Camera Vehicle Tracking](https://github.com/saadK3/MOMT-FYP)
+
+**Final Year Project | Industry Collaboration with Hazen.ai**
+
+Real-time vehicle tracking system designed to maintain consistent global identities across five synchronized camera feeds.
+
+- Cross-camera vehicle re-identification
+- Ground-plane footprint matching
+- WebSocket backend
+- Interactive 3D trajectory visualization
+
+`Python` `Computer Vision` `WebSocket` `Unity WebGL`
+
+</td>
+<td width="50%" valign="top">
+
+### [AutoServe AI](https://github.com/M-ibby04/AutoServe-AI)
+
+**Agentic AI | Collaborative Project**
+
+Multi-agent startup automation system with specialized CEO, Product, Engineering, Marketing, and QA agents.
+
+- Structured agent communication
+- Automated GitHub workflows
+- Landing-page generation
+- Slack and email integration
+
+`Python` `LLM Agents` `GitHub API` `Slack API`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [EnviroSense 360](https://github.com/M-ibby04/mlopsproject)
+
+**Federated Learning | Collaborative Project**
+
+Distributed health risk prediction system integrating federated learning with MLOps workflows.
+
+- Manual FedAvg aggregation
+- Data drift detection
+- Conditional model retraining
+- Containerized inference and monitoring
+
+`FastAPI` `Docker` `GitHub Actions` `Streamlit`
+
+</td>
+<td width="50%" valign="top">
+
+### [Trust-Aware Multi-Agent Travel Planner](https://github.com/AbdSipra/trust-aware-multi-agent-travel-planner)
+
+**Agentic AI | Research Project**
+
+Multi-agent planning system for constrained travel planning with trust-aware information propagation.
+
+- Multi-agent coordination
+- Deterministic tool integration
+- Constrained planning
+- Trust-aware information handling
+
+`Python` `LangGraph` `Multi-Agent Systems`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Document Layout Detection](https://github.com/AbdSipra/Rodla-Based-CV-System)
+
+**Computer Vision | Model Robustness**
+
+Document layout detection using Detectron2 Faster R-CNN on the PubLayNet dataset.
+
+- Document layout analysis
+- Object detection
+- Robustness benchmarking
+- Evaluation against image distortions
+
+`Detectron2` `PyTorch` `OpenCV`
+
+</td>
+<td width="50%" valign="top">
+
+### [EmojiGuard](https://github.com/AbdSipra/EmojiGuard)
+
+**Natural Language Processing | AI Safety**
+
+Research project exploring the detection of Unicode- and emoji-obfuscated LLM jailbreak prompts.
+
+- Transformer-based classification
+- Unicode obfuscation analysis
+- Handcrafted feature extraction
+- Adversarial prompt detection
+
+`Python` `DistilBERT` `NLP` `AI Safety`
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## Technical Stack
 
-### AI & Machine Learning
+### Programming Languages
 
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-0E75B6?style=flat-square)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-0E75B6?style=flat-square)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-0E75B6?style=flat-square&logo=opencv&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-0E75B6?style=flat-square)
-![Agentic AI](https://img.shields.io/badge/Agentic%20AI-0E75B6?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-0E75B6?style=flat-square)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" alt="Programming Languages" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" height="35" alt="SQL" />
+</p>
 
-### Languages
+### Artificial Intelligence & Machine Learning
 
-![Python](https://img.shields.io/badge/Python-0E75B6?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-0E75B6?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-0E75B6?style=flat-square&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-0E75B6?style=flat-square&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-0E75B6?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-0E75B6?style=flat-square&logo=css&logoColor=white)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" alt="AI Frameworks" />
+</p>
 
-### Frameworks & Libraries
+<p align="left">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-334155?style=flat-square" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Detectron2-334155?style=flat-square" />
+  <img src="https://img.shields.io/badge/RAG-334155?style=flat-square" />
+</p>
 
-![PyTorch](https://img.shields.io/badge/PyTorch-0E75B6?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0E75B6?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0E75B6?style=flat-square&logo=scikitlearn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-0E75B6?style=flat-square&logo=langchain&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-0E75B6?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-0E75B6?style=flat-square&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-0E75B6?style=flat-square&logo=nodedotjs&logoColor=white)
+### Backend & Application Development
 
-### Data & Computer Vision
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,react,vite" alt="Backend and Application Development" />
+</p>
 
-![Pandas](https://img.shields.io/badge/Pandas-0E75B6?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-0E75B6?style=flat-square&logo=numpy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-0E75B6?style=flat-square&logo=opencv&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/REST%20APIs-334155?style=flat-square" />
+  <img src="https://img.shields.io/badge/gRPC-244C5A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white" />
+</p>
 
-### MLOps & Engineering
+### MLOps & DevOps
 
-![Git](https://img.shields.io/badge/Git-0E75B6?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0E75B6?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0E75B6?style=flat-square&logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-0E75B6?style=flat-square&logo=jenkins&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-0E75B6?style=flat-square&logo=kubernetes&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0E75B6?style=flat-square&logo=mlflow&logoColor=white)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,githubactions,jenkins" alt="MLOps and DevOps" />
+</p>
 
----
+<p align="left">
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/DVC-945DD6?style=flat-square&logo=dvc&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubeflow-326CE5?style=flat-square" />
+  <img src="https://img.shields.io/badge/CI%2FCD-334155?style=flat-square" />
+</p>
 
-# Selected Projects
+### Development Tools
 
-A selection of projects across **Agentic AI, Computer Vision, MLOps, NLP, and Machine Learning**.
-
-Collaborative projects hosted on teammates' repositories are clearly identified.
-
-## Agentic AI
-
-### [Trust-Aware Multi-Agent Travel Planner](https://github.com/AbdSipra/trust-aware-multi-agent-travel-planner)
-
-Agentic AI research project for constrained travel planning using deterministic tools, multi-agent coordination, and a trust-aware propagation layer for handling unreliable intermediate information.
-
-`Python` `Multi-Agent Systems` `LangGraph`
-
-### [AutoServe AI](https://github.com/M-ibby04/AutoServe-AI)
-
-**Team Project · Hosted under M-ibby04**
-
-Multi-agent startup automation system with specialized CEO, Product, Engineer, Marketing, and QA agents communicating through a structured message bus.
-
-Automates landing-page generation together with GitHub issue and pull-request workflows, Slack updates, and email delivery.
-
-`Python` `LLM Agents` `GitHub API` `Slack API`
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,postman" alt="Development Tools" />
+</p>
 
 ---
 
-## Computer Vision
+## Additional Projects
 
-### [MCVT — Multi-Camera Vehicle Tracking](https://github.com/saadK3/MOMT-FYP)
+### Computer Vision & Deep Learning
 
-**Final Year Project · Industry Collaboration with Hazen.ai · Hosted under saadK3**
+| Project | Description |
+| :--- | :--- |
+| [Pneumonia Prediction](https://github.com/AbdSipra/Pneumonia-Prediction) | Chest X-ray classification using CNN, ResNet18, and Grad-CAM. |
+| [Research & Implementation](https://github.com/AbdSipra/Research-and-Implementation) | CNN-based traffic sign recognition with FGSM adversarial training. |
+| [Traffic Sign Classification](https://github.com/AbdSipra/Traffic-Sign-Classification) | Classical computer vision, image enhancement, segmentation, and feature extraction. |
+| [Handwritten-to-Word Converter](https://github.com/M-ibby04/handwritten-to-word-converter) | OCR-based document conversion using EasyOCR and automated formatting. Collaborative project. |
 
-Real-time multi-camera vehicle tracking system designed to maintain consistent global identities across five synchronized camera feeds.
+### Machine Learning & Data Analytics
 
-Includes cross-camera re-identification, a WebSocket backend, camera-stream simulation, and Unity WebGL visualization of vehicle trajectories.
+| Project | Description |
+| :--- | :--- |
+| [Flight Delay Prediction](https://github.com/AbdSipra/FlightDelay-Pred) | Random Forest classification and regression using flight and weather data. |
+| [Careem Ride Auto-Analyst](https://github.com/AbdSipra/Careem-Ride-Auto-Analyst) | Ride-marketplace analytics using synthetic Karachi ride data and interactive visualization. |
+| [Optimized ML Pipeline](https://github.com/AbdSipra/Optimized-ML-Pipeline) | Benchmarking serial, parallel, and Dask-based execution strategies. |
 
-`Python` `Computer Vision` `WebSocket` `Unity WebGL`
+### MLOps & Software Engineering
 
-### [Rodla-Based CV System](https://github.com/AbdSipra/Rodla-Based-CV-System)
+| Project | Description |
+| :--- | :--- |
+| [Kubeflow ML Pipeline](https://github.com/AbdSipra/mlops-kubeflow-assignmen) | Model training, data versioning, and experiment tracking using Kubeflow, DVC, and MLflow. |
+| [GitHub Actions ML Workflow](https://github.com/AbdSipra/mlops-classactivity4) | Automated data preprocessing, model training, evaluation, and containerization. |
+| [Flask Kubernetes CI/CD](https://github.com/saadK3/flask-k8s-ci-cd-assignment) | Application deployment using Docker, Kubernetes, Jenkins, and GitHub Actions. Collaborative project. |
 
-Document-layout detection and robustness benchmarking system built using Detectron2 Faster R-CNN on PubLayNet, with evaluation against blur, noise, warping, and JPEG compression.
+### NLP & AI Applications
 
-`Python` `Detectron2` `PyTorch` `OpenCV`
+| Project | Description |
+| :--- | :--- |
+| [Story2Audio](https://github.com/AbdSipra/Story2Audio) | gRPC-based text-to-speech microservice using Parler-TTS and Gradio. |
+| [Story2Audio — Team Implementation](https://github.com/saadK3/story2audio) | Extended microservice with API documentation and concurrent-load evaluation. Collaborative project. |
+| [XSS Detection](https://github.com/M-ibby04/INFO_SEC_PROJECT) | Security-focused classification pipeline using CNN feature extraction and SVM. Collaborative project. |
 
-### [Pneumonia Prediction](https://github.com/AbdSipra/Pneumonia-Prediction)
+### Web Development
 
-Chest X-ray classification pipeline comparing a custom CNN with transfer-learned ResNet18 and using Grad-CAM for visual model interpretation.
-
-`PyTorch` `Torchvision` `Grad-CAM`
-
-### [Research & Implementation](https://github.com/AbdSipra/Research-and-Implementation)
-
-Implementation of a published CNN-based traffic sign recognition approach on the GTSRB dataset, extended with FGSM adversarial training.
-
-`PyTorch` `GTSRB` `Adversarial Training`
-
-### [Traffic Sign Classification](https://github.com/AbdSipra/Traffic-Sign-Classification)
-
-Classical computer vision approach to traffic sign analysis using filtering, enhancement, segmentation, and feature-based image processing techniques.
-
-`Python` `OpenCV` `Classical Computer Vision`
-
----
-
-## MLOps
-
-### [Optimized ML Pipeline](https://github.com/AbdSipra/Optimized-ML-Pipeline)
-
-Benchmarking project comparing serial, parallel, and Dask-based hybrid execution strategies for machine learning pipelines.
-
-`Python` `Scikit-learn` `Dask`
-
-### [Kubeflow ML Pipeline](https://github.com/AbdSipra/mlops-kubeflow-assignmen)
-
-MLOps pipeline combining Kubeflow Pipelines, DVC, MLflow, and Kubernetes for model training, data versioning, and experiment tracking.
-
-`Kubeflow` `DVC` `MLflow` `Kubernetes`
-
-### [GitHub Actions ML Workflow](https://github.com/AbdSipra/mlops-classactivity4)
-
-Automated machine learning workflow covering preprocessing, training, evaluation, and containerization through GitHub Actions.
-
-`GitHub Actions` `Docker`
-
-### [Federated Health Risk System](https://github.com/M-ibby04/mlopsproject)
-
-**Team Project · Hosted under M-ibby04**
-
-Federated learning system using manual FedAvg across distributed clients with drift detection, FastAPI inference, Docker, CI/CD, and Streamlit dashboards.
-
-`FastAPI` `Docker` `GitHub Actions` `Streamlit`
-
-### [Flask Kubernetes CI/CD](https://github.com/saadK3/flask-k8s-ci-cd-assignment)
-
-**Team Project · Hosted under saadK3**
-
-CI/CD workflow combining GitHub Actions, Jenkins, Docker, and Kubernetes for application deployment and rolling updates.
-
-`Flask` `Jenkins` `Kubernetes`
+| Project | Description |
+| :--- | :--- |
+| [Portfolio Website](https://github.com/AbdSipra/portfolio-website) | Personal portfolio built using React and Vite. |
+| [Project Portfolio](https://github.com/AbdSipra/Portfolio) | Central collection of personal and collaborative projects. |
 
 ---
 
-## NLP & AI Safety
-
-### [EmojiGuard](https://github.com/AbdSipra/EmojiGuard)
-
-Research project exploring detection of Unicode- and emoji-obfuscated LLM jailbreak prompts using DistilBERT combined with handcrafted obfuscation features.
-
-`Python` `NLP` `DistilBERT`
-
-### [Story2Audio](https://github.com/AbdSipra/Story2Audio)
-
-gRPC-based text-to-speech microservice using Parler-TTS with sentence-level synthesis, input validation, and a Gradio interface.
-
-`gRPC` `Hugging Face` `Gradio`
-
-### [Story2Audio — Team Implementation](https://github.com/saadK3/story2audio)
-
-**Team Project · Hosted under saadK3**
-
-Extended implementation of the Story2Audio microservice with API documentation, test cases, and concurrent-load performance evaluation.
-
-`gRPC` `Parler-TTS`
-
-### [XSS Detection](https://github.com/M-ibby04/INFO_SEC_PROJECT)
-
-**Team Project · Hosted under M-ibby04**
-
-Security-focused ML pipeline that converts XSS payloads into grayscale representations, extracts features using a CNN, and performs classification with an SVM.
-
-`CNN` `SVM` `Security`
-
----
-
-## Machine Learning & Data
-
-### [Flight Delay Prediction](https://github.com/AbdSipra/FlightDelay-Pred)
-
-End-to-end supervised machine learning pipeline combining structured flight records with temporal weather features and training Random Forest models for classification and regression tasks.
-
-`Python` `Pandas` `Scikit-learn`
-
-### [Careem Ride Auto-Analyst](https://github.com/AbdSipra/Careem-Ride-Auto-Analyst)
-
-Ride-marketplace analytics application built around synthetic Karachi ride data, with automated business insights and a map-based route explorer.
-
-`Python` `Data Analysis` `Dashboard`
-
-### [Handwritten-to-Word Converter](https://github.com/M-ibby04/handwritten-to-word-converter)
-
-**Team Project · Hosted under M-ibby04**
-
-OCR application that converts handwritten notes into editable Word documents using EasyOCR and automated document formatting.
-
-`EasyOCR` `python-docx` `Gradio`
-
----
-
-## Web & Portfolio
-
-### [Portfolio](https://github.com/AbdSipra/Portfolio)
-
-Central repository connecting my personal and collaborative projects.
-
-### [Portfolio Website](https://github.com/AbdSipra/portfolio-website)
-
-Personal portfolio website built using React and Vite.
-
-`React` `Vite`
-
----
-
-## Freelance & Collaboration
-
-I work on practical AI engineering projects involving **Python automation, AI model integration, APIs, databases, and backend services**.
-
-[View AI Automation Services](https://www.fiverr.com/s/aexaxmK)
-
-For professional discussions, technical collaborations, or project inquiries, connect with me through LinkedIn or email.
-
----
-
-## GitHub Activity
+## GitHub Statistics
 
 <div align="center">
 
-<img
-  src="https://github-stats-extended.vercel.app/api?username=AbdSipra&show_icons=true&theme=transparent&hide_border=true"
-  alt="Abdullah Sipra's GitHub Stats"
-  height="165"
-/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=AbdSipra&show_icons=true&theme=transparent&hide_border=true&title_color=0E75B6&icon_color=0E75B6" alt="GitHub Statistics" />
 
-<img
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=AbdSipra&layout=compact&theme=transparent&hide_border=true"
-  alt="Most Used Languages"
-  height="165"
-/>
+<img width="41%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AbdSipra&layout=compact&theme=transparent&hide_border=true&title_color=0E75B6&langs_count=8" alt="Most Used Languages" />
+
+</div>
+
+### Contribution Streak
+
+<div align="center">
+
+<img width="75%" src="https://streak-stats.demolab.com?user=AbdSipra&theme=transparent&hide_border=true&ring=0E75B6&fire=0E75B6&currStreakLabel=0E75B6" alt="GitHub Contribution Streak" />
+
+</div>
+
+### Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AbdSipra&bg_color=00000000&color=64748b&line=0E75B6&point=0E75B6&area=true&hide_border=true" alt="GitHub Contribution Activity Graph" />
 
 </div>
 
 ---
 
-## Contact
+## Education
+
+**Bachelor of Science in Artificial Intelligence**
+
+National University of Computer and Emerging Sciences (FAST-NUCES)
+
+Islamabad, Pakistan | Graduated May 2026
+
+---
+
+## Freelance & Collaboration
+
+I provide AI development and automation services, with a focus on integrating AI capabilities into practical applications and business workflows.
+
+### Services
+
+- AI agents and multi-agent applications
+- Python automation and scripting
+- LLM and AI API integrations
+- RAG-based chatbots and document assistants
+- AI model integration
+- Backend development and REST APIs
+- Workflow automation
+
+### Freelance Platforms
+
+<p align="left">
+  <a href="https://www.upwork.com/freelancers/~0117e363e3e900b9a7">
+    <img src="https://img.shields.io/badge/Upwork-108A00?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork Profile" />
+  </a>
+  <a href="https://www.fiverr.com/s/aexaxmK">
+    <img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr Profile" />
+  </a>
+</p>
+
+For project inquiries, professional discussions, and technical collaborations, connect through LinkedIn, email, or either freelance platform.
+
+---
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0E75B6?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullahsipra)
-[![GitHub](https://img.shields.io/badge/GitHub-0E75B6?style=flat-square&logo=github&logoColor=white)](https://github.com/AbdSipra)
-[![Email](https://img.shields.io/badge/Email-0E75B6?style=flat-square&logo=gmail&logoColor=white)](mailto:abdullahsipra2003@gmail.com)
+## Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullahsipra)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbdSipra)
+[![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullahsipra2003@gmail.com)
+
+[![Upwork](https://img.shields.io/badge/Upwork-108A00?style=flat-square&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~0117e363e3e900b9a7)
+[![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=flat-square&logo=fiverr&logoColor=white)](https://www.fiverr.com/s/aexaxmK)
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=AbdSipra&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
 
 </div>
