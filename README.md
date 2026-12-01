@@ -276,13 +276,15 @@ Research project exploring the detection of Unicode- and emoji-obfuscated LLM ja
 
 </div>
 
+
 ### Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AbdSipra&bg_color=00000000&color=64748b&line=0E75B6&point=0E75B6&area=true&hide_border=true" alt="GitHub Contribution Activity Graph" />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AbdSipra&theme=react-dark&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" />
 
 </div>
+
 
 ---
 
