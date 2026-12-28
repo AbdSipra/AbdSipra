@@ -7,7 +7,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullahsipra)
 [![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbdSipra/Portfolio)
-[View my CV (PDF)](./AbdullahAhmedNawazSipra_CV.pdf)
+[![View CV (PDF)](https://img.shields.io/badge/View%20CV%20(PDF)-334155?style=for-the-badge)](./AbdullahAhmedNawazSipra_CV.pdf)
 [![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullahsipra2003@gmail.com)
 
 Karachi, Pakistan
